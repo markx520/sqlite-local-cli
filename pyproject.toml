@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sqlite-local-cli"
+version = "0.1.0"
+description = "Standalone local SQLite inspection, querying, and integrity check CLI."
+readme = "README_EN.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "pics (dy: pics)" }]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/markx520/sqlite-local-cli"
+Repository = "https://github.com/markx520/sqlite-local-cli"
+Issues = "https://github.com/markx520/sqlite-local-cli/issues"
+
+[project.scripts]
+sqlite-local = "sqlite_local_cli.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
